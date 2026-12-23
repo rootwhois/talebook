@@ -1,18 +1,7 @@
 name: Build and Push Docker Image
 
 on:
-  push:
-    branches:
-      - master
-      - dev/*
-      - claude/*
-      - codex/*
-    tags:
-      - "v*"
-  pull_request:
-    branches:
-      - master
-
+  workflow_dispatch:
 env:
   REGISTRY: docker.io
   GHCR_REGISTRY: ghcr.io

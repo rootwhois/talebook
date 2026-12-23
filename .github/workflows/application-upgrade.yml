@@ -1,7 +1,5 @@
 name: Build signed application upgrade
 on:
-  release:
-    types: [published]
   workflow_dispatch:
     inputs:
       commit:
